@@ -70,3 +70,11 @@ node tools/preview.mjs
 - 輕量純色背幕去背適合棚拍或單色牆面，不替代 AI 複雜背景人像分割；使用者亦可直接上傳透明 PNG 取得完美人物描邊發光。
 - 上傳照片僅於大小安全範圍內（單張 ≤ ~900 KB base64）納入 JSON 備份，且不直接塞入 `localStorage` 以避免瀏覽器容量爆掉。
 - **下一步**：交由 **GH 發布員** 執行單線建倉、推送 `main`、啟用 Pages、線上驗收與投遞 `directory-queue`；日後欲轉正式版（移除 `Beta`）前再依規範執行 5 角色黑盒假人驗貨（Persona QA）。
+
+## GitHub 發布紀錄（GH 發布員）
+- **發布時間**：2026-12-26T16:02:19.812Z
+- **GitHub 儲存庫**：https://github.com/peterkuo/thumbnail-composer（Public，分支 `main`）
+- **Pages 來源**：`main` 根目錄（`/`）
+- **正式網址**：https://peterkuo.github.io/thumbnail-composer/
+- **發布版號**：v001
+- **公關佇列**：已透過 `publish-app.mjs thumbnail-composer --sync --queue` 投遞至 `webApps` 待合批收錄。
