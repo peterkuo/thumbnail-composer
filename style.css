@@ -17,6 +17,7 @@
   color: var(--ink);
 }
 * { box-sizing: border-box }
+[hidden] { display: none !important; }
 @supports (height: 1svh) {
   @media (max-width: 900px) {
     :root { --top-gap: clamp(16px, 3svh, 36px) }

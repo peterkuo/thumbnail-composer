@@ -31,6 +31,7 @@
   color: var(--ink);
 }
 * { box-sizing: border-box }
+[hidden] { display: none !important; }
 @supports (height: 1svh) {
   @media (max-width: 900px) {
     :root { --top-gap: clamp(16px, 3svh, 36px) }
@@ -1216,7 +1217,7 @@ SOFTWARE.</pre></details>
 
   <div id="toast" popover="manual" role="status" aria-live="polite"></div>
 <script>
-const RELEASE = 'v001';
+const RELEASE = 'v002';
 </script>
 <script>
 'use strict';
