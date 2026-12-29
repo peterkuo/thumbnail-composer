@@ -43,6 +43,9 @@ async function checkRemoteUrl(baseUrl) {
 
 async function attachListenerTracker(page) {
   await page.addInitScript(() => {
+    Object.defineProperty(navigator, 'share', { value: undefined });
+    window.__testCopies = [];
+    Object.defineProperty(navigator, 'clipboard', { value: { writeText: async text => { window.__testCopies.push(text); } } });
     window.__smokeWired = new WeakSet();
     const orig = EventTarget.prototype.addEventListener;
     EventTarget.prototype.addEventListener = function (type, listener, options) {

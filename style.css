@@ -788,3 +788,10 @@ pre { white-space: pre-wrap; overflow-wrap: anywhere; font-size: 0.8rem }
     scroll-behavior: auto !important;
   }
 }
+
+/* Allow narrow screens and wider locale fonts to reflow. */
+@media (max-width: 960px) {
+  .topbar, .top-actions { min-width: 0; max-width: 100%; flex-wrap: wrap; }
+  .top-actions .ghost-btn { white-space: normal; min-height: 44px; }
+  .workspace, .stage-col, .inspector, .inspector-body, fieldset.card { min-width: 0; }
+}
